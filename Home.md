@@ -23,7 +23,7 @@ Job aids and philosophy for identifying, mapping, and communicating with stakeho
 
 How the work itself is structured, tracked, and documented across a project's lifecycle.
 
-- **Milestone Template** *(coming soon)* — the shared 10-milestone structure, engagement-checkpoint milestones, and how projects may adapt it
+- [Milestone Template](./Milestone-Template) *(in progress)* — the shared 10-milestone structure, engagement-checkpoint milestones, and how projects may adapt it
 - **Software Selection & Management of Change** *(coming soon)* — resolving plant-process MOC vs. simulation-software MOC scope per project
 - **Flowsheet Version Changelog Format** *(coming soon)* — the `V####` versioning convention and the wiki changelog table format
 - **Documentation & Governance Habits** *(coming soon)* — keeping a running decision trail instead of a single end-of-project writeup
